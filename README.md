@@ -4,6 +4,10 @@ An anonymised extract from a security assessment of a real wearable prototype an
 
 [Download the Excel workbook](./Wearable_TARA_Public_Case_Study.xlsx)
 
+[Read the CRA requirements mapping](./Wearable_CRA_Public_Case_Study.md)
+
+The CRA case study links the wearable’s risks to Annex I requirements, proposed controls and the evidence needed to verify them.
+
 ## What the workbook shows
 
 The workbook traces 16 scenarios from the assets and affected security properties through possible consequences, risk ratings, and proposed controls. The scenarios cover recordings and metadata on the wearable, device firmware, pairing credentials, and recordings and software on the companion app.
