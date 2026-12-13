@@ -1,0 +1,22 @@
+{
+  "full_inventory": {
+    "format": "CycloneDX",
+    "spec_version": "1.7",
+    "top_level_component_entries": 214
+  },
+  "production_inventory": {
+    "format": "CycloneDX",
+    "spec_version": "1.7",
+    "top_level_component_entries": 94
+  },
+  "production_scan": {
+    "scanner": "grype",
+    "scanner_version": "0.122.1",
+    "match_entries": 51,
+    "severity_counts": {
+      "Critical": 3,
+      "High": 35,
+      "Medium": 13
+    }
+  }
+}
